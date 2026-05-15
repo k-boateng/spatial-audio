@@ -1,0 +1,6 @@
+build/
+*.wav
+*.mp3
+hrtf/
+desktop.ini
+.vscode/
